@@ -1,13 +1,14 @@
 #include <iostream>
+#include <cmath>
 using namespace std;
 int main() {
     int a, b, op;
     double result;
     cout << "Введите первое число\n";
     cin >> a;
-    cout << "Введите оператор\n1\t+\n2\t-\n3\t*\n4\t/\n\n";
+    cout << "Введите оператор\n1\t+\n2\t-\n3\t*\n4\t/\n5\t^\n\n";
     cin >> op;
-    cout << "Введите другое число\n";
+    cout << "Введите второе число\n";
     cin >> b;
     switch(op) {
     case 1:
@@ -21,6 +22,9 @@ int main() {
         break;
     case 4:
         result = (double)a / b;
+        break;
+    case 5:
+        result = pow(a, b);
         break;
     }
     cout << "Результат = " << result;
